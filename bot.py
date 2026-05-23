@@ -13,6 +13,9 @@ import logging
 from utils.database import Database
 from utils.config_manager import ConfigManager
 
+import os
+os.makedirs("data", exist_ok=True)
+
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
